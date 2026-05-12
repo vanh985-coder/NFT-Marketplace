@@ -95,3 +95,9 @@ node indexer.js
 cd abi-form-test
 yarn dev
 ```
+## 📺 Demo Video
+Bấm vào hình dưới đây để xem quy trình vận hành hệ thống:
+
+[![Xem Demo trên YouTube](https://img.youtube.com/vi/yg_dOPa74_w/0.jpg)](https://www.youtube.com/watch?v=yg_dOPa74_w)
+
+*Lưu ý: Video minh họa toàn bộ luồng từ Mint NFT 3D -> Đăng bán -> Mua hàng & Đồng bộ Indexer.*
